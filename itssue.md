@@ -1,0 +1,2 @@
+- [iframe sandbox Attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe#attr-sandbox)
+- [amp-iframe-origin-policy](https://github.com/ampproject/amphtml/blob/master/spec/amp-iframe-origin-policy.md)
